@@ -4,6 +4,7 @@ project:
   render:
     - index.qmd
     - getting-started.qmd
+    - development-builds.qmd
     - data-and-r.qmd
     - analyses.qmd
     - plots.qmd
@@ -33,6 +34,8 @@ website:
         text: Overview
       - href: getting-started.qmd
         text: Getting started
+      - href: development-builds.qmd
+        text: Dev builds
       - href: data-and-r.qmd
         text: Data & R
       - href: analyses.qmd

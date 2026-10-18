@@ -176,6 +176,22 @@ a:hover { color: var(--sea-dark); }
 .download-card img { border-radius: 24px; width: 118px; }
 .download-card h3 { font-size: 1.8rem; margin: .15rem 0; }
 .download-card p { margin: .35rem 0; }
+.development-status {
+  background: #fff4d9;
+  border: 1px solid #ead59d;
+  color: #564415;
+  margin: 1.8rem 0 2.6rem;
+  padding: 1rem 1.2rem;
+}
+.development-status p { margin: 0; }
+.download-card-pending { background: #f3f4f4; border-color: var(--rule); }
+.download-card-pending img { filter: grayscale(1); opacity: .7; }
+.button-disabled {
+  background: #e1e5e6;
+  border-color: #c7ced1;
+  color: #66767d;
+  cursor: default;
+}
 
 .screenshot-grid {
   display: grid;

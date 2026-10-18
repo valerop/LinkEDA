@@ -1,0 +1,97 @@
+---
+title: "Development builds"
+description: "Download current LinkEDA development builds for testing on macOS and Windows."
+---
+
+<p class="eyebrow">Preview software for testing</p>
+
+# LinkEDA development builds
+
+Development builds make recent LinkEDA changes available before the next
+public release. They may change quickly and have received less testing than
+the versions on the [Getting started](getting-started.qmd) page. Keep copies of
+important data and report any unexpected behaviour with the exact build
+version.
+
+::: {.development-status}
+**Current build: LinkEDA 0.0.127**  
+Published 18 October 2026. The macOS R package is available now. The Windows
+edition will be added to this same page when it is ready.
+:::
+
+## macOS {#macos}
+
+::: {.download-card}
+<img src="assets/LinkEDA.png" alt="LinkEDA application icon.">
+<div>
+<p class="eyebrow">Development build · macOS arm64 · R 4.6 · 36.9 MB</p>
+<h3>R binary package</h3>
+<p>Installs LinkEDA 0.0.127 in an existing Apple Silicon R 4.6 library. It
+includes the latest development changes and is intended for testing.</p>
+<p><a class="button button-primary" href="https://www.uv.es/valerop/LinkEDA/downloads/development/LinkEDA_0.0.127-macOS-arm64-R-4.6.tgz">Download the macOS R package</a></p>
+</div>
+:::
+
+### Requirements
+
+- Apple Silicon Mac (M1 or newer).
+- R 4.6 for arm64.
+- macOS 14 or later.
+
+### Install from R or RStudio
+
+Install the required packages, then install the LinkEDA binary directly from
+the development release:
+
+```r
+install.packages(c(
+  "digest", "effectsize", "statmod", "withr", "janitor",
+  "later", "mice", "miceadds", "psych"
+))
+
+install.packages(
+  "https://www.uv.es/valerop/LinkEDA/downloads/development/LinkEDA_0.0.127-macOS-arm64-R-4.6.tgz",
+  repos = NULL,
+  type = "binary"
+)
+
+library(LinkEDA)
+LinkEDA()
+```
+
+You can also download the `.tgz` and select it in RStudio through **Tools >
+Install Packages > Install from: Package Archive File**. No Apple notarisation
+or Gatekeeper approval is needed for this R package.
+
+### Checksum
+
+| File | SHA-256 |
+|---|---|
+| `LinkEDA_0.0.127-macOS-arm64-R-4.6.tgz` | `0c7a6c5428c98d1bfbbd4b80362f9b2d9c94e0d6fa364ec7e831299e00a6bceb` |
+
+## Windows {#windows}
+
+::: {.download-card .download-card-pending}
+<img src="assets/LinkEDA.png" alt="LinkEDA application icon.">
+<div>
+<p class="eyebrow">Planned for this development cycle</p>
+<h3>Windows build coming later</h3>
+<p>The Windows development package is not available yet. Its download,
+requirements and checksum will appear here without changing the stable
+Windows downloads.</p>
+<p><span class="button button-disabled" aria-disabled="true">Not yet available</span></p>
+</div>
+:::
+
+## Stable versions
+
+For the current public macOS and Windows editions, use the
+[stable download page](getting-started.qmd). Published stable packages remain
+available in [GitHub Releases](https://github.com/valerop/LinkEDA/releases).
+
+## Report a problem
+
+Report problems through the [LinkEDA issue tracker on
+GitHub](https://github.com/valerop/LinkEDA/issues). Include **LinkEDA 0.0.127
+development**, your macOS and R versions, and the steps needed to reproduce
+the problem.
